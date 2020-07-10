@@ -1,8 +1,6 @@
-# Linguakit wiki
+# Detected bugs
 
-## Detected bugs
-
-### Splitter
+## Splitter
 
 - [X] ~~[es] Úsalo~~ [[fixed in commit b38f047]](https://github.com/citiususc/Linguakit/commit/b38f047b7be50ec1acb99ad7fce4ff8e7d4b3138)  
     Some verbal forms are not splitted correctly when they start with uppercase.   
@@ -18,7 +16,7 @@
     **expected**: 'Este', 'xeito', '.'  
     **got**: 'Es', 'te', 'xeito', '.'  
 
-### Tagger
+## Tagger
 
 - [X] ~~[gl] a ría~~ [[fixed in commit ac8d345]](https://github.com/citiususc/Linguakit/commit/ac8d3459f3923e8baf9cfbd4505d0ade5663bac0)    
     > _Vin a ría onte._    
