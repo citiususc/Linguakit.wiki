@@ -1,1 +1,5 @@
-Welcome to the Linguakit wiki!
+# Linguakit wiki
+
+## Detected bugs
+
+### Splitter
