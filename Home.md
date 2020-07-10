@@ -22,3 +22,10 @@
 
 - [X] ~~[gl] a ría~~ [[fixed in commit ac8d345]](https://github.com/citiususc/Linguakit/commit/ac8d3459f3923e8baf9cfbd4505d0ade5663bac0)    
     > _Vin a ría onte._    
+
+- [ ] [pt] Mos   
+    This entity is incorrectly splitted and tagged as PP+PP, even at positions without ambiguity (e.g. starting with an uppercase letter and in the middle of the sentence).
+    > (pt) _Estive em **Mos** no verão._  
+
+    **expected**: "Mos mos NP00000"   
+    **got**: "Mos me+os PP+PP"    
