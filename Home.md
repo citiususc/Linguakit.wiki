@@ -20,7 +20,7 @@
     Some imperative forms of _abrir_ are incorrectly lemmatized as _abrasar_ when combined with some clitics.  
     > _**Ábraselo** inmediatamente._  
 
-    **expected**: 'Abra', 'se'  
+    **expected**: 'Abra', 'se', 'lo'  
     **got**: 'Abrase', 'lo'   
 
 ## Tagger
