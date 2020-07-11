@@ -11,10 +11,17 @@
 
 - [ ] [gl] Este   
     The determiner _este_ is incorrectly splitted at the beginning of the sentence.  
-    > _Este xeito._  
+    > _**Este** xeito._  
 
     **expected**: 'Este', 'xeito', '.'  
     **got**: 'Es', 'te', 'xeito', '.'  
+
+- [ ] [es] Ábraselo   
+    Some imperative forms of _abrir_ are incorrectly lemmatized as _abrasar_ when combined with some clitics.  
+    > _**Ábraselo** inmediatamente._  
+
+    **expected**: 'Abra', 'se'  
+    **got**: 'Abrase', 'lo'   
 
 ## Tagger
 
