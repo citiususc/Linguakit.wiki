@@ -23,6 +23,14 @@
     **expected**: 'Abra', 'se', 'lo'  
     **got**: 'Abrase', 'lo'   
 
+- [ ] [gl] Splitted entities   
+    Some entities are splitted even in non ambiguous positions (middle of the sentence).  
+    > _O concerto foi na **Casa das Crechas**_  
+
+    **expected**: 'Casa', 'de', 'as', 'Crechas'  
+    **got**: 'Casa', 'de', 'as', 'Cre', 'che', 'as'  
+    Other examples: Follas Vellas, Ponte Caldelas, Alfama, Área Central, Rías Baixas, Torrente Ballester, Apóstolo 
+
 ## Tagger
 
 - [X] ~~[gl] a ría~~ [[fixed in commit ac8d345]](https://github.com/citiususc/Linguakit/commit/ac8d3459f3923e8baf9cfbd4505d0ade5663bac0)    
