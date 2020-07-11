@@ -29,6 +29,7 @@
 
     **expected**: 'Casa', 'de', 'as', 'Crechas'  
     **got**: 'Casa', 'de', 'as', 'Cre', 'che', 'as'  
+
     Other examples: Follas Vellas, Ponte Caldelas, Alfama, Área Central, Rías Baixas, Torrente Ballester, Apóstolo 
 
 ## Tagger
