@@ -9,6 +9,12 @@
     **expected**: 'Usa', 'lo', 'con', 'precaución', '.'    
     **got**: 'Úsalo', 'con', 'precaución', '.'   
 
+    With two clitics as well [[fixed in commit 2e28d5d]](https://github.com/citiususc/Linguakit/commit/2e28d5daadf7cdfb9afd5516d7da9be16c120547)
+    > _Ábreselo antes._
+
+    **expected**: 'Abre', 'se', 'lo', 'antes', '.'    
+    **got**: 'Ábreselo', 'antes', '.'
+
 - [ ] [gl] Este   
     The determiner _este_ is incorrectly splitted at the beginning of the sentence.  
     > _**Este** xeito._  
