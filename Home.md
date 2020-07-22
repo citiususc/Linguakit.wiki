@@ -15,7 +15,7 @@
     **expected**: 'Abre', 'se', 'lo', 'antes', '.'    
     **got**: 'Ábreselo', 'antes', '.'
 
-- [ ] [gl] Este   [[fixed in commit e09dd4f]](https://github.com/citiususc/Linguakit/commit/e09dd4f50864ebd2841fb400c624dcba425a91cb)
+- [X] ~~[gl] Este~~   [[fixed in commit e09dd4f]](https://github.com/citiususc/Linguakit/commit/e09dd4f50864ebd2841fb400c624dcba425a91cb)
     The determiner _este_ is incorrectly splitted at the beginning of the sentence.  
     > _**Este** xeito._  
 
