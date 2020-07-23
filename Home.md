@@ -31,7 +31,7 @@
     **expected**: 'Abra', 'se', 'lo'  
     **got**: 'Abrase', 'lo'   
 
-- [ ] [gl] Splitted entities   
+- [X] ~~[gl] Splitted entities~~    [[fixed in commit 706a7bd]](https://github.com/citiususc/Linguakit/commit/706a7bd7155c748981c42dd7ce341d8d55af410f)
     Some entities are splitted even in non ambiguous positions (middle of the sentence).  
     > _O concerto foi na **Casa das Crechas**_  
 
