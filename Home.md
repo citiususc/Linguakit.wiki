@@ -54,3 +54,13 @@
 
     **expected**: "Mos mos NP00000"   
     **got**: "Mos me+os PP+PP"    
+
+## NER/NEC
+
+- [ ] [es] Castilla-La Mancha    
+    This is a multi-token entity, but is treated as two independent entities.
+    > _Yo soy de Castilla-La Mancha._   
+
+    **expected**: "Castilla-La_Mancha NP00G00"   
+    **got**: "Castilla-La castilla-la NP00V00   
+             Mancha mancha NP00G00"    
