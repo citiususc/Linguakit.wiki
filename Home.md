@@ -57,7 +57,7 @@
 
 ## NER/NEC
 
-- [ ] [es] Castilla-La Mancha    
+- [X] ~~[es] Castilla-La Mancha~~ [[fixed in commit cb6508c]](https://github.com/citiususc/Linguakit/commit/cb6508c381cd25ca2b4049606a0c7472b3521f98)    
     This is a multi-token entity, but is treated as two independent entities.
     > _Yo soy de Castilla-La Mancha._   
 
