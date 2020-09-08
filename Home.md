@@ -39,7 +39,14 @@
     **got**: 'Casa', 'de', 'as', 'Cre', 'che', 'as'  
 
     Other examples: Follas Vellas, Ponte Caldelas, Alfama, Área Central, Rías Baixas, Torrente Ballester, Apóstolo, Orella 
-  
+
+- [ ] [es] Correos   
+    The entity _Correos_ is ambiguous with the imperative form _correos_ (_corred_ + _os_)
+    > _Tengo que ir a **Correos** inmediatamente._  
+
+    **expected**: 'Correos'  
+    **got**: 'Corred', 'os'   
+
 ## Tagger
 
 - [X] ~~[gl] a ría~~ [[fixed in commit ac8d345]](https://github.com/citiususc/Linguakit/commit/ac8d3459f3923e8baf9cfbd4505d0ade5663bac0)    
