@@ -40,7 +40,7 @@
 
     Other examples: Follas Vellas, Ponte Caldelas, Alfama, Área Central, Rías Baixas, Torrente Ballester, Apóstolo, Orella 
 
-- [ ] [es] Correos   
+- [X] ~~[es] Correos~~ [[fixed in commit 7a53f3a]](https://github.com/citiususc/Linguakit/commit/7a53f3aafd80a235fd7d3df93dfef87cd1d0a9b0)   
     The entity _Correos_ is ambiguous with the imperative form _correos_ (_corred_ + _os_)
     > _Tengo que ir a **Correos** inmediatamente._  
 
