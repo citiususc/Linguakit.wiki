@@ -24,12 +24,12 @@
 
     Value of variable $excep
 
-- [ ] [es] Ábraselo   
-    Some imperative forms of _abrir_ are incorrectly lemmatized as _abrasar_ when combined with some clitics.  
-    > _**Ábraselo** inmediatamente._  
+- [ ] [es] Abráselo   
+    Some imperative forms of _abrasar_ are incorrectly lemmatized as _abrir_ when combined with some clitics.  
+    > _**Abráselo** inmediatamente._  
 
-    **expected**: 'Abra', 'se', 'lo'  
-    **got**: 'Abrase', 'lo'   
+    **expected**: 'Abrase', 'lo'  
+    **got**: 'Abra', 'se', 'lo'   
 
 - [X] ~~[gl] Splitted entities~~    [[fixed in commit 706a7bd]](https://github.com/citiususc/Linguakit/commit/706a7bd7155c748981c42dd7ce341d8d55af410f)  
     Some entities are splitted even in non ambiguous positions (middle of the sentence).  
