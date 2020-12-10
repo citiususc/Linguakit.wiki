@@ -54,7 +54,7 @@
     **expected**: 'Correos'  
     **got**: 'Corred', 'os'   
 
-- [ ] [es] Reírse    
+- [X] ~~[es] Reírse~~ [[fixed in commit 23fab4a]](https://github.com/citiususc/Linguakit/commit/23fab4a3ef42972205b902bb5cae54fa9e276f87)   
     Verbs with accented infinitives are incorrectly splitted when combined with one clitic.
     > No quiere _**reírse** de él._  
 
