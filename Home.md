@@ -54,6 +54,13 @@
     **expected**: 'Correos'  
     **got**: 'Corred', 'os'   
 
+- [ ] [es] Reírse    
+    Verbs with accented infinitives are incorrectly splitted when combined with one clitic.
+    > No quiere _**reírse** de él._  
+
+    **expected**: 'reír', 'se'  
+    **got**: 'reírse'   
+
 ## Tagger
 
 - [X] ~~[gl] a ría~~ [[fixed in commit ac8d345]](https://github.com/citiususc/Linguakit/commit/ac8d3459f3923e8baf9cfbd4505d0ade5663bac0)    
