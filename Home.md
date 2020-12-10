@@ -31,7 +31,7 @@
     **expected**: 'Abrase', 'lo'  
     **got**: 'Abra', 'se', 'lo'   
 
-- [ ] [es] Enseñarlo   
+- [X] ~~[es] Enseñarlo~~   [[fixed in commit 27c9f8e]](https://github.com/citiususc/Linguakit/commit/27c9f8e678dfd8a06c357b1b7cb3a89b53c62343)     
     Verb forms having non-ascii chars (ex. "ñ") and clitics attached are incorrectly splitted. 
     > _Quiero **enseñarlo**._  
 
